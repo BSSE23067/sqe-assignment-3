@@ -1,0 +1,116 @@
+2026-12-12 02:12:44,714 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-12 02:12:44,738 INFO o.a.j.JMeter: Loading user properties from: C:\jmeter\bin\user.properties
+2026-12-12 02:12:44,739 INFO o.a.j.JMeter: Loading system properties from: C:\jmeter\bin\system.properties
+2026-12-12 02:12:44,752 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: java.version=25.0.5.1
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: os.name=Windows 11
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: os.version=10.0
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-12 02:12:44,753 INFO o.a.j.JMeter: Available Processors =8
+2026-12-12 02:12:44,773 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-12 02:12:44,773 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-12 02:12:44,773 INFO o.a.j.JMeter: JMeterHome=C:\jmeter
+2026-12-12 02:12:44,773 INFO o.a.j.JMeter: user.dir  =E:\OneDrive\university work\assignments\seventh semester\sqe work\assignment3
+2026-12-12 02:12:44,775 INFO o.a.j.JMeter: PWD       =E:\OneDrive\university work\assignments\seventh semester\sqe work\assignment3
+2026-12-12 02:12:45,015 INFO o.a.j.JMeter: IP: 192.168.0.108 Name: DESKTOP-2FNBKOD FullName: 192.168.0.108
+2026-12-12 02:12:45,049 INFO o.a.j.s.FileServer: Default base='E:\OneDrive\university work\assignments\seventh semester\sqe work\assignment3'
+2026-12-12 02:12:45,050 INFO o.a.j.s.FileServer: Set new base='E:\OneDrive\university work\assignments\seventh semester\sqe work\assignment3'
+2026-12-12 02:12:45,451 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-12 02:12:45,497 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-12 02:12:45,500 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-12 02:12:45,503 INFO o.a.j.s.SaveService: Loading file: plan.jmx
+2026-12-12 02:12:45,564 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 02:12:45,564 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 02:12:45,564 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 02:12:45,564 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-12 02:12:45,564 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-12 02:12:45,564 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-12 02:12:45,600 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-12 02:12:45,620 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-12 02:12:45,621 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-12 02:12:45,621 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-12 02:12:45,625 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-12 02:12:45,625 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-12 02:12:45,716 INFO o.a.j.JMeter: Running test (1797023565716)
+2026-12-12 02:12:45,741 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-12-12 02:12:45,741 INFO o.a.j.e.StandardJMeterEngine: Starting 20 threads for group Thread Group.
+2026-12-12 02:12:45,741 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-12 02:12:45,742 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=20 ramp-up=30 delayedStart=false
+2026-12-12 02:12:45,751 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-12-12 02:12:45,762 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-12 02:12:45,762 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-12 02:12:47,246 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-2
+2026-12-12 02:12:48,746 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-3
+2026-12-12 02:12:48,770 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-2FNBKOD
+2026-12-12 02:12:48,777 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-12 02:12:48,778 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-12 02:12:48,778 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-12 02:12:48,779 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-12 02:12:48,779 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-12 02:12:50,245 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-4
+2026-12-12 02:12:51,745 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-5
+2026-12-12 02:12:53,246 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-6
+2026-12-12 02:12:54,744 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-7
+2026-12-12 02:12:56,244 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-8
+2026-12-12 02:12:57,743 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-9
+2026-12-12 02:12:59,244 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-10
+2026-12-12 02:13:00,062 INFO o.a.j.r.Summariser: summary +     17 in 00:00:14 =    1.2/s Avg:   443 Min:   249 Max:  1180 Err:     0 (0.00%) Active: 10 Started: 10 Finished: 0
+2026-12-12 02:13:00,743 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-11
+2026-12-12 02:13:02,244 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-12
+2026-12-12 02:13:03,744 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-13
+2026-12-12 02:13:05,244 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-14
+2026-12-12 02:13:06,743 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-15
+2026-12-12 02:13:08,243 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-16
+2026-12-12 02:13:09,743 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-17
+2026-12-12 02:13:11,245 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-18
+2026-12-12 02:13:12,744 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-19
+2026-12-12 02:13:14,243 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-20
+2026-12-12 02:13:30,030 INFO o.a.j.r.Summariser: summary +    133 in 00:00:30 =    4.4/s Avg:   718 Min:   202 Max:  3649 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-12-12 02:13:30,031 INFO o.a.j.r.Summariser: summary =    150 in 00:00:44 =    3.4/s Avg:   687 Min:   202 Max:  3649 Err:     0 (0.00%)
+2026-12-12 02:14:00,249 INFO o.a.j.r.Summariser: summary +     93 in 00:00:30 =    3.1/s Avg:  2744 Min:  1039 Max:  6146 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-12-12 02:14:00,249 INFO o.a.j.r.Summariser: summary =    243 in 00:01:15 =    3.3/s Avg:  1474 Min:   202 Max:  6146 Err:     0 (0.00%)
+2026-12-12 02:14:34,398 INFO o.a.j.r.Summariser: summary +    101 in 00:00:34 =    3.0/s Avg:  3769 Min:   478 Max:  7974 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-12-12 02:14:34,400 INFO o.a.j.r.Summariser: summary =    344 in 00:01:49 =    3.2/s Avg:  2148 Min:   202 Max:  7974 Err:     0 (0.00%)
+2026-12-12 02:15:00,284 INFO o.a.j.r.Summariser: summary +     68 in 00:00:26 =    2.6/s Avg:  5703 Min:   303 Max: 15121 Err:     0 (0.00%) Active: 20 Started: 20 Finished: 0
+2026-12-12 02:15:00,284 INFO o.a.j.r.Summariser: summary =    412 in 00:02:15 =    3.1/s Avg:  2735 Min:   202 Max: 15121 Err:     0 (0.00%)
+2026-12-12 02:15:12,962 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-15
+2026-12-12 02:15:13,547 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-11
+2026-12-12 02:15:14,653 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-10
+2026-12-12 02:15:14,712 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-18
+2026-12-12 02:15:14,911 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-20
+2026-12-12 02:15:14,999 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-4
+2026-12-12 02:15:15,669 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-16
+2026-12-12 02:15:15,827 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-8
+2026-12-12 02:15:15,827 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-8
+2026-12-12 02:15:16,014 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-17
+2026-12-12 02:15:16,015 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-17
+2026-12-12 02:15:16,102 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-12
+2026-12-12 02:15:16,103 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-12
+2026-12-12 02:15:16,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-5
+2026-12-12 02:15:16,451 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-5
+2026-12-12 02:15:16,804 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-3
+2026-12-12 02:15:16,804 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-3
+2026-12-12 02:15:18,145 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-6
+2026-12-12 02:15:18,146 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-6
+2026-12-12 02:15:18,621 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-19
+2026-12-12 02:15:18,622 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-19
+2026-12-12 02:15:18,964 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-13
+2026-12-12 02:15:18,966 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-13
+2026-12-12 02:15:19,309 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-2
+2026-12-12 02:15:19,310 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-2
+2026-12-12 02:15:19,324 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-14
+2026-12-12 02:15:19,325 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-14
+2026-12-12 02:15:19,577 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-9
+2026-12-12 02:15:19,578 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-9
+2026-12-12 02:15:19,702 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-7
+2026-12-12 02:15:19,702 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-7
+2026-12-12 02:15:19,774 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-1
+2026-12-12 02:15:19,775 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-12-12 02:15:19,776 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-12 02:15:19,781 INFO o.a.j.r.Summariser: summary +     62 in 00:00:19 =    3.2/s Avg:  2995 Min:   686 Max:  6701 Err:     0 (0.00%) Active: 0 Started: 20 Finished: 20
+2026-12-12 02:15:19,783 INFO o.a.j.r.Summariser: summary =    474 in 00:02:34 =    3.1/s Avg:  2769 Min:   202 Max: 15121 Err:     0 (0.00%)
